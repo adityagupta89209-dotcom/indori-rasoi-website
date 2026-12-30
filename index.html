@@ -1,0 +1,119 @@
+<!doctype html>
+<html lang="hi-Latn">
+<head>
+  <meta charset="utf-8">
+  <title>Indori Rasoi | Indore ka asli swaad</title>
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@500;700;800&display=swap" rel="stylesheet">
+  <style>
+    :root{--cream:#fff8e8;--paper:#fffdf7;--green:#123f32;--deep:#092b22;--gold:#f4ae20;--orange:#ef6a32;--ink:#17382f;--muted:#6f7d76;--line:#e8dfc8}
+    *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--cream);color:var(--ink);font:500 17px/1.55 "Baloo 2",system-ui,sans-serif}
+    h1,h2,h3,.brand,.eyebrow,.topbar,.btn,.filter,.add,.checkout{letter-spacing:.01em}h1,h2,h3{font-family:"Baloo 2",system-ui,sans-serif}.eyebrow{letter-spacing:.08em;text-transform:uppercase}.hero p{letter-spacing:.01em}.section-head h2{letter-spacing:-.025em}.dish h3{letter-spacing:-.01em}.topbar strong{letter-spacing:.02em}
+    a{text-decoration:none;color:inherit}button,input{font:inherit}
+    .topbar{background:var(--deep);color:#fff;padding:8px 20px;text-align:center;font-size:14px}.topbar strong{color:var(--gold)}
+    nav{height:78px;display:flex;align-items:center;justify-content:space-between;padding:0 max(20px,calc(50% - 560px));background:rgba(255,248,232,.96);position:sticky;top:0;z-index:20;border-bottom:1px solid var(--line)}
+    .brand{font-size:28px;font-weight:800;color:var(--green)}.brand span{color:var(--orange)}
+    .navlinks{display:flex;align-items:center;gap:24px}.navlinks a{font-weight:700}.bag{border:0;border-radius:22px;background:var(--green);color:#fff;padding:10px 16px;cursor:pointer}.bag i{color:var(--gold);font-style:normal}
+    .hero{min-height:520px;padding:64px max(20px,calc(50% - 560px));display:grid;grid-template-columns:1.1fr .9fr;align-items:center;position:relative;background-image:linear-gradient(90deg,#092b22ee 0%,#092b22dd 40%,#092b2240 75%,#092b2210 100%),url("mjc-feb-horizontal-358622344.webp");background-position:center;background-size:cover;background-repeat:no-repeat;color:#fff8e8;overflow:hidden}
+    .eyebrow{display:inline-flex;padding:6px 12px;border:1px solid #e4ba57;border-radius:30px;color:#ffe2a0;font-weight:800;font-size:14px}.hero h1{font-size:clamp(48px,8vw,82px);line-height:.92;margin:18px 0;color:#fff8e8}.hero h1 em{display:block;color:#ffc43d;font-style:normal}.hero p{max-width:520px;font-size:20px}.hero-actions{display:flex;gap:12px;margin-top:26px}.btn{border:0;border-radius:28px;padding:13px 22px;background:var(--gold);color:var(--deep);font-weight:800;cursor:pointer}.btn.secondary{background:#fff;border:1px solid var(--line);color:var(--green)}
+    .plate{width:min(420px,42vw);aspect-ratio:1;border-radius:50%;margin:auto;background:var(--green);border:18px solid #fff;box-shadow:0 24px 60px #5c3d1926;position:relative;display:grid;place-items:center}.plate:before{content:"POHA  ✦  JALEBI  ✦  INDORE";position:absolute;width:150%;height:150%;border:2px dashed #e8b83b;border-radius:50%;display:grid;place-items:center;color:#fff;text-align:center;font-weight:800;font-size:14px;letter-spacing:3px}.plate-core{width:58%;height:58%;border-radius:50%;overflow:hidden;transform:rotate(-7deg);border:8px solid #fff}.plate-core img{width:100%;height:100%;object-fit:cover;display:block}
+    section{padding:64px max(20px,calc(50% - 560px))}.section-head{display:flex;justify-content:space-between;align:end;margin-bottom:24px}.section-head h2{font-size:38px;line-height:1;margin:0;color:var(--green)}.section-head p{color:var(--muted);margin:0}
+    .offers{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}.offer{padding:24px;border:1px solid var(--line);border-radius:18px;background:var(--paper);min-height:150px}.offer.gold{background:var(--gold);border-color:var(--gold)}.offer.orange{background:#fff1e7;border-color:#f1c4a9}.offer small{display:block;color:var(--muted);margin-bottom:8px}.offer strong{display:block;font-size:26px;color:var(--green)}.offer.gold strong{color:var(--deep)}
+    .menu-wrap{background:#f4edda}.filters{display:flex;gap:8px;margin-bottom:20px;overflow:auto}.filter{border:1px solid var(--line);background:var(--paper);border-radius:22px;padding:8px 16px;cursor:pointer;white-space:nowrap}.filter.active{background:var(--green);color:#fff;border-color:var(--green)}
+    .menu-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}.dish{background:var(--paper);border:1px solid var(--line);border-radius:16px;overflow:hidden}.dish-img{width:100%;height:150px;object-fit:cover;display:block}.dish-info{padding:14px 18px 18px;display:flex;align-items:center;justify-content:space-between;gap:12px}.dish h3{margin:0;font-size:18px}.dish small{color:var(--muted)}.dish-price{text-align:right}.dish-price strong{display:block;color:var(--orange);font-size:19px}.add{width:32px;height:32px;border:0;border-radius:50%;background:var(--green);color:#fff;font-size:20px;line-height:1;cursor:pointer}
+    .visit{display:grid;grid-template-columns:1fr 1fr;gap:24px;align-items:center}.visit-card{background:var(--green);color:#fff;border-radius:22px;padding:32px}.visit-card h2{font-size:36px;margin:0 0 10px}.visit-card p{margin:6px 0}.visit-card span{color:var(--gold)}.stats{display:grid;grid-template-columns:repeat(2,1fr);gap:12px}.stat{border:1px solid var(--line);border-radius:16px;padding:20px;background:var(--paper)}.stat strong{display:block;font-size:34px;color:var(--orange)}
+    footer{background:var(--deep);color:#dfe9e4;padding:28px max(20px,calc(50% - 560px));display:flex;justify-content:space-between;align-items:center}.cart-toast{position:fixed;right:20px;bottom:20px;background:var(--deep);color:#fff;padding:14px 18px;border-radius:14px;box-shadow:0 12px 30px #0003;transform:translateY(100px);transition:.25s;z-index:30}.cart-toast.show{transform:none}
+    .cart-overlay{position:fixed;inset:0;background:#092b2266;z-index:40;opacity:0;pointer-events:none;transition:.25s}.cart-overlay.open{opacity:1;pointer-events:auto}
+    .cart-drawer{position:fixed;right:0;top:0;width:min(420px,92vw);height:100%;background:var(--paper);z-index:41;padding:24px;transform:translateX(100%);transition:.25s;display:flex;flex-direction:column}.cart-drawer.open{transform:none}    .cart-head{display:flex;justify-content:space-between;align-items:center;border-bottom:1px solid var(--line);padding-bottom:14px}.cart-head h2{margin:0}.cart-title{display:flex;align-items:center;gap:10px}.back-cart{border:0;background:transparent;color:var(--green);padding:6px 0;font-weight:800;cursor:pointer}.close-cart{border:0;background:var(--line);width:36px;height:36px;border-radius:50%;cursor:pointer;font-size:18px}.cart-items{flex:1;overflow:auto;padding:14px 0}.cart-row{display:grid;grid-template-columns:1fr auto;gap:12px;padding:12px 0;border-bottom:1px solid var(--line)}.cart-row strong{display:block}.cart-row small{color:var(--muted)}.qty{display:flex;align-items:center;gap:8px}.qty button{width:28px;height:28px;border:1px solid var(--line);border-radius:50%;background:#fff;cursor:pointer}.cart-footer{border-top:1px solid var(--line);padding-top:16px}.cart-total{display:flex;justify-content:space-between;font-size:22px;font-weight:800;margin-bottom:12px}.checkout{width:100%;border:0;border-radius:24px;padding:14px;background:var(--orange);color:#fff;font-weight:800;cursor:pointer}.empty-cart{text-align:center;color:var(--muted);padding:50px 10px}.add{width:auto;height:auto;border-radius:18px;padding:7px 12px;font-size:14px}
+    @media(max-width:780px){nav{height:68px}.navlinks a{display:none}.hero{grid-template-columns:1fr;padding-top:44px;text-align:center}.hero p{margin-inline:auto}.hero-actions{justify-content:center}.plate{width:260px;margin-top:44px}.offers,.menu-grid,.visit{grid-template-columns:1fr}.section-head{align-items:start}.section-head p{display:none}.visit{gap:14px}footer{flex-direction:column;text-align:center;gap:8px}.stats{margin-top:8px}}
+  </style>
+</head>
+<body>
+  <div class="topbar">Roshan subah, Indori swaad — <strong>Free breakfast delivery</strong></div>
+  <nav>
+    <a class="brand" href="#">Indori <span>Rasoi</span></a>
+    <div class="navlinks"><a href="#offers">Khaas Offers</a><a href="#menu">Menu</a><a href="#visit">Milne Ka Pata</a><button class="bag" id="bag">Bag · <i>0</i></button></div>
+  </nav>
+  <header class="hero">
+    <div><span class="eyebrow">Indore se • Dil tak</span><h1>Indori <em>Rasoi</em></h1><p>Garma-garam poha, kadak chai aur Indore ke asli swaad ka har niwala—ab har subah thodi aur khaas.</p><div class="hero-actions"><a class="btn" href="#menu">Taste Karein</a><a class="btn secondary" href="#offers">Aaj Ke Offers</a></div></div>
+    <div></div>
+  </header>
+  <section id="offers">
+    <div class="section-head"><h2>Rasoi Ke Special</h2><p>Aaj hi try karein</p></div>
+    <div class="offers">
+      <article class="offer gold"><small>Family Favourite</small><strong>Family Thali</strong><p>4 log ke liye — 20% khaas savings</p></article>
+      <article class="offer orange"><small>Subah Ka Swaad</small><strong>Poha + Jalebi</strong><p>11 baje tak — double treat</p></article>
+      <article class="offer"><small>Meethi Surprise</small><strong>₹499 se upar</strong><p>Har order par Gulab Jamun free</p></article>
+    </div>
+  </section>
+  <section class="menu-wrap" id="menu">
+    <div class="section-head"><h2>Indori Ki Peshkash</h2><p>Fresh • Local • Full Flavour</p></div>
+    <div class="filters"><button class="filter active" data-filter="all">Sab Kuch</button><button class="filter" data-filter="breakfast">Nashta</button><button class="filter" data-filter="main">Main Course</button><button class="filter" data-filter="sweet">Mithaas</button><button class="filter" data-filter="drink">Thandai & Drinks</button></div>
+    <div class="menu-grid" id="menuGrid"></div>
+  </section>
+  <section id="visit">
+    <div class="visit">
+      <div class="visit-card"><h2>Aaiye, Indore Ki Mehfil Mein</h2><p><span>●</span> 56 Dukan ke paas, New Palasia</p><p><span>●</span> Subah 8 se raat 11 baje tak</p><p><span>●</span> Indore, Madhya Pradesh 452001</p></div>
+      <div class="stats"><div class="stat"><strong>30+</strong><span>Desi Pakwaan</span></div><div class="stat"><strong>8 AM</strong><span>Fresh Nashta</span></div><div class="stat"><strong>11 PM</strong><span>Dopahar Se Raat Tak</span></div><div class="stat"><strong>100%</strong><span>Taazi Saamagri</span></div></div>
+    </div>
+  </section>
+  <footer><strong>Indori Rasoi</strong><small>Sample restaurant website • No real online payment</small></footer>
+  <div class="cart-overlay" id="cartOverlay"></div>
+  <aside class="cart-drawer" id="cartDrawer" aria-label="Shopping bag">
+    <div class="cart-head"><div class="cart-title"><button class="back-cart" id="backCart" aria-label="Pichhe jaayein">← Pichhle Par</button><h2>Aapka Bag</h2></div><button class="close-cart" id="closeCart" aria-label="Bag band karein">×</button></div>
+    <div class="cart-items" id="cartItems"></div>
+    <div class="cart-footer"><div class="cart-total"><span>Kul Yog</span><span id="cartTotal">₹0</span></div><button class="checkout" id="checkout">Order Ko Aage Badhayein</button></div>
+  </aside>
+  <div class="cart-toast" id="toast">Aapke Bag Mein Add Ho Gaya</div>
+  <script>
+    const dishes=[
+      ['Indori Poha','Subah Ka Nashta','breakfast',40,'food-images/poha.jpg'],
+      ['Bhutte ka Kees','Indori Street Special','breakfast',80,'food-images/bhutte.jpg'],
+      ['Dal Bafla Thali','Poori Indori Thali','main',180,'food-images/bafla.jpg'],
+      ['Jalebi','Taazi • 250 Gram','sweet',90,'food-images/jalebi.jpg'],
+      ['Sabudana Khichdi','Light & Delicious','breakfast',60,'food-images/sabudana.jpg'],
+      ['Kachori','Ek Crispy Bite','breakfast',25,'food-images/kachori.jpg'],
+      ['Paneer Butter Masala','Creamy Aur Khaas','main',200,'food-images/paneer.jpg'],
+      ['Jeera Rice','Khushbudar Basmati','main',110,'food-images/rice.jpg'],
+      ['Shikanji','Thandi • Refreshing','drink',70,'food-images/shikanji.jpg'],
+      ['Gulab Jamun','Garama-Garam • 2 Pieces','sweet',40,'food-images/gulab.jpg'],
+      ['Moong Dal Halwa','Seasonal Mithaas','sweet',100,'food-images/halwa.jpg'],
+      ['Matka Kulfi','Old-School Indori Kulfi','sweet',50,'food-images/kulfi.jpg']
+    ];
+    const cart={};
+    const grid=document.getElementById('menuGrid');
+    function updateBag(){
+      const entries=Object.entries(cart);
+      const count=entries.reduce((sum,[,item])=>sum+item.qty,0);
+      const total=entries.reduce((sum,[,item])=>sum+(item.price*item.qty),0);
+      document.querySelector('#bag i').textContent=count;
+      document.getElementById('cartTotal').textContent=`₹${total}`;
+      document.getElementById('cartItems').innerHTML=entries.length?entries.map(([name,item])=>`
+        <div class="cart-row"><div><strong>${name}</strong><small>₹${item.price} each</small></div>
+        <div class="qty"><button aria-label="${name} kam karein" data-minus="${name}">−</button><span>${item.qty}</span><button aria-label="${name} badhayein" data-plus="${name}">+</button></div></div>`).join(''):`<div class="empty-cart">Aapka Bag Abhi Khaali Hai<br>Chuniye, kaunsi Indori dish aapki pasand hai.</div>`;
+      document.querySelectorAll('[data-plus]').forEach(button=>button.onclick=()=>{cart[button.dataset.plus].qty++;updateBag()});
+      document.querySelectorAll('[data-minus]').forEach(button=>button.onclick=()=>{const name=button.dataset.minus;cart[name].qty--;if(cart[name].qty<=0)delete cart[name];updateBag()});
+    }
+    function render(filter='all'){
+      grid.innerHTML=dishes.filter(d=>filter==='all'||d[2]===filter).map(d=>`<article class="dish"><img class="dish-img" src="${d[4]}" alt="${d[0]}" loading="lazy"><div class="dish-info"><div><h3>${d[0]}</h3><small>${d[1]}</small></div><div class="dish-price"><strong>₹${d[3]}</strong><button class="add" data-name="${d[0]}" data-price="${d[3]}" aria-label="${d[0]} bag mein daalein">+</button></div></div></article>`).join('');
+      document.querySelectorAll('.add').forEach(button=>button.onclick=()=>{
+        const name=button.dataset.name;
+        cart[name]?cart[name].qty++:cart[name]={price:Number(button.dataset.price),qty:1};
+        updateBag();
+        const toast=document.getElementById('toast');toast.classList.add('show');setTimeout(()=>toast.classList.remove('show'),1400);
+      });
+    }
+    function openCart(){document.getElementById('cartDrawer').classList.add('open');document.getElementById('cartOverlay').classList.add('open')}
+    function closeCart(){document.getElementById('cartDrawer').classList.remove('open');document.getElementById('cartOverlay').classList.remove('open')}
+    document.getElementById('bag').onclick=openCart;
+    document.getElementById('backCart').onclick=closeCart;
+    document.getElementById('closeCart').onclick=closeCart;
+    document.getElementById('cartOverlay').onclick=closeCart;
+    document.getElementById('checkout').onclick=()=>{alert(Object.keys(cart).length?'Aapka demo order taiyar hai. Real payment ki suvidha abhi nahi hai.':'Pehle apni pasand ki dish bag mein add karein.')};
+    document.querySelectorAll('.filter').forEach(button=>button.onclick=()=>{document.querySelectorAll('.filter').forEach(b=>b.classList.remove('active'));button.classList.add('active');render(button.dataset.filter)});
+    render();
+  </script>
+</body>
+</html>
